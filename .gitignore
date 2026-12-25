@@ -1,0 +1,16 @@
+# sound and footage of the owner
+voice.wav
+Audio Final.*
+jurnal-*.mp4
+# results and temporary files
+Masih Diulang Terus*.mp4
+*.mp4
+*.mkv
+*.wav
+*.mp3
+render-sementara/
+potongan/
+lembar-cek*
+# references and packages
+referensi/
+node_modules/

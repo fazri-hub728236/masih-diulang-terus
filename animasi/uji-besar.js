@@ -1,0 +1,4 @@
+// node uji-besar.js <out.jpg> <columns> <cell width> <frame:x0,y0,x1,y1> ...   crops of finished frames at real size
+const fs=require('fs'),D=require('./dasar.js'),F=require('./film.js');const [,,out,c,w,...L]=process.argv;
+(async()=>{const cw=+w,sel=[];let y=0,h=0;const R=[];for(const q of L){const[n,b]=q.split(':'),k=b.split(',').map(Number),X=await F.gambar(+n);const o=D.kan(cw,Math.round(cw*(k[3]-k[1])/(k[2]-k[0])));o.g.imageSmoothingQuality='high';o.g.drawImage(X.c,k[0],k[1],k[2]-k[0],k[3]-k[1],0,0,o.w,o.h);o.g.font='bold 18px Arial';o.g.fillStyle='#ff0';o.g.fillText(q,6,18);R.push(o)}
+const rows=[];for(let i=0;i<R.length;i+=+c)rows.push(R.slice(i,i+ +c));const HH=rows.map(r=>Math.max(...r.map(o=>o.h))),S=D.kan(cw*c,HH.reduce((a,b)=>a+b,0));rows.forEach((r,j)=>{r.forEach((o,i)=>S.g.drawImage(o.c,i*cw,y));y+=HH[j]});fs.writeFileSync(out,S.c.toBuffer('image/jpeg',92))})();

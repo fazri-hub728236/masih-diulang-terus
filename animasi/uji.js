@@ -1,0 +1,4 @@
+// node uji.js <out.jpg> <columns> <width> <shot@time> ...   stills of single shots, without text
+const fs=require('fs'),D=require('./dasar.js'),K=require('./kertas.js');const [,,out,c,w,...L]=process.argv,cw=+w,ch=Math.round(cw*16/9),a=D.kan(),o=D.kan(),S=D.kan(cw*+c,ch*Math.ceil(L.length/+c));S.g.imageSmoothingQuality='high';S.g.font='18px Arial';const ms=[];
+L.forEach((q,i)=>{const[s,t]=q.split('@'),T0=Date.now(),M=require('./shot'+s.padStart(2,'0')+'.js');D.bersih(a);a.g.fillStyle='#000';a.g.fillRect(0,0,D.W,D.H);M.gambar(a.g,+t);K.lapis(a.g,o.g,Math.round(t*30),M.lapis);S.g.drawImage(o.c,i%+c*cw,Math.floor(i/+c)*ch,cw,ch);S.g.fillStyle='#ff0';S.g.fillText(q,i%+c*cw+6,Math.floor(i/+c)*ch+20);ms.push(Date.now()-T0)});
+fs.writeFileSync(out,S.c.toBuffer('image/jpeg',90));console.log('ms',ms.join(' '));
