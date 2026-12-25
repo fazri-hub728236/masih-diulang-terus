@@ -1,5 +1,5 @@
 // Resumable render: node potong.js [f0] [f1]   parts of 60 frames, at most 2 processes. A finished part is kept until the code changes.
-const fs=require('fs'),path=require('path'),crypto=require('crypto'),{spawn}=require('child_process');const N=60,AKHIR=1320,PROSES=2;
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{spawn}=require('child_process');const N=60,AKHIR=1452,PROSES=2;
 const TMP=process.env.SEMENTARA||path.join(__dirname,'..','render-sementara'),DIR=path.join(TMP,'potongan'),[,,a='0',b=String(AKHIR)]=process.argv;fs.mkdirSync(DIR,{recursive:true});
 const F=require('./film.js');require('./rekaman.js').siapkan();
 // fingerprint of a part: the common files and the shots inside it

@@ -1,5 +1,5 @@
 {
-"durasi": 44.0,
+"durasi": 48.4,
 "kata": [
 {
 "kata": "Kenapa",
@@ -153,328 +153,328 @@
 },
 {
 "kata": "Di",
-"mulai": 14.22,
-"akhir": 14.65
+"mulai": 15.42,
+"akhir": 15.85
 },
 {
 "kata": "Self-Talk",
-"mulai": 14.65,
-"akhir": 15.03
+"mulai": 15.85,
+"akhir": 16.23
 },
 {
 "kata": "Journal,",
-"mulai": 15.03,
-"akhir": 15.43
+"mulai": 16.23,
+"akhir": 16.63
 },
 {
 "kata": "kamu",
-"mulai": 15.84,
-"akhir": 16.07
+"mulai": 17.04,
+"akhir": 17.27
 },
 {
 "kata": "nggak",
-"mulai": 16.07,
-"akhir": 16.24
+"mulai": 17.27,
+"akhir": 17.44
 },
 {
 "kata": "disuruh",
-"mulai": 16.24,
-"akhir": 16.6
+"mulai": 17.44,
+"akhir": 17.8
 },
 {
 "kata": "nulis",
-"mulai": 16.6,
-"akhir": 16.79
+"mulai": 17.8,
+"akhir": 17.99
 },
 {
 "kata": "panjang.",
-"mulai": 16.79,
-"akhir": 17.25
+"mulai": 17.99,
+"akhir": 18.45
 },
 {
 "kata": "Satu",
-"mulai": 17.65,
-"akhir": 17.95
+"mulai": 18.85,
+"akhir": 19.15
 },
 {
 "kata": "halaman,",
-"mulai": 17.95,
-"akhir": 18.35
+"mulai": 19.15,
+"akhir": 19.55
 },
 {
 "kata": "cuma",
-"mulai": 18.35,
-"akhir": 18.85
+"mulai": 19.55,
+"akhir": 20.05
 },
 {
 "kata": "satu",
-"mulai": 18.85,
-"akhir": 19.11
+"mulai": 20.05,
+"akhir": 20.31
 },
 {
 "kata": "pertanyaan.",
-"mulai": 19.11,
-"akhir": 19.74
+"mulai": 20.31,
+"akhir": 20.94
 },
 {
 "kata": "Misalnya,",
-"mulai": 20.05,
-"akhir": 20.56
+"mulai": 21.25,
+"akhir": 21.76
 },
 {
 "kata": "apa",
-"mulai": 21.11,
-"akhir": 21.41
+"mulai": 22.31,
+"akhir": 22.61
 },
 {
 "kata": "yang",
-"mulai": 21.41,
-"akhir": 21.62
+"mulai": 22.61,
+"akhir": 22.82
 },
 {
 "kata": "akhirnya",
-"mulai": 21.62,
-"akhir": 22.06
+"mulai": 22.82,
+"akhir": 23.26
 },
 {
 "kata": "bisa",
-"mulai": 22.06,
-"akhir": 22.23
+"mulai": 23.26,
+"akhir": 23.43
 },
 {
 "kata": "kamu",
-"mulai": 22.23,
-"akhir": 22.5
+"mulai": 23.43,
+"akhir": 23.7
 },
 {
 "kata": "ikhlaskan?",
-"mulai": 22.5,
-"akhir": 23.17
+"mulai": 23.7,
+"akhir": 24.37
 },
 {
 "kata": "Sisanya",
-"mulai": 23.52,
-"akhir": 24.11
+"mulai": 24.72,
+"akhir": 25.31
 },
 {
 "kata": "kosong,",
-"mulai": 24.11,
-"akhir": 24.57
+"mulai": 25.31,
+"akhir": 25.77
 },
 {
 "kata": "buat",
-"mulai": 24.77,
-"akhir": 25.15
+"mulai": 25.97,
+"akhir": 26.35
 },
 {
 "kata": "jawaban",
-"mulai": 25.15,
-"akhir": 25.62
+"mulai": 26.35,
+"akhir": 26.82
 },
 {
 "kata": "paling",
-"mulai": 25.62,
-"akhir": 26.0
+"mulai": 26.82,
+"akhir": 27.2
 },
 {
 "kata": "jujur",
-"mulai": 26.0,
-"akhir": 26.4
-},
-{
-"kata": "dari",
-"mulai": 26.4,
-"akhir": 26.52
-},
-{
-"kata": "kamu.",
-"mulai": 26.52,
-"akhir": 26.86
-},
-{
-"kata": "Nggak",
-"mulai": 27.12,
-"akhir": 27.41
-},
-{
-"kata": "perlu",
-"mulai": 27.41,
+"mulai": 27.2,
 "akhir": 27.6
 },
 {
-"kata": "rapi,",
+"kata": "dari",
 "mulai": 27.6,
-"akhir": 28.11
-},
-{
-"kata": "dan",
-"mulai": 28.11,
-"akhir": 28.64
-},
-{
-"kata": "nggak",
-"mulai": 28.64,
-"akhir": 28.82
-},
-{
-"kata": "ada",
-"mulai": 28.82,
-"akhir": 28.99
-},
-{
-"kata": "yang",
-"mulai": 28.99,
-"akhir": 29.1
-},
-{
-"kata": "baca.",
-"mulai": 29.1,
-"akhir": 29.48
-},
-{
-"kata": "Pelan-pelan,",
-"mulai": 29.79,
-"akhir": 30.74
-},
-{
-"kata": "isi",
-"mulai": 30.74,
-"akhir": 31.37
-},
-{
-"kata": "kepalamu",
-"mulai": 31.37,
-"akhir": 31.88
-},
-{
-"kata": "punya",
-"mulai": 31.88,
-"akhir": 32.15
-},
-{
-"kata": "tempat",
-"mulai": 32.15,
-"akhir": 32.45
-},
-{
-"kata": "lain,",
-"mulai": 32.45,
-"akhir": 32.83
-},
-{
-"kata": "selain",
-"mulai": 33.19,
-"akhir": 33.59
-},
-{
-"kata": "di",
-"mulai": 33.59,
-"akhir": 33.76
-},
-{
-"kata": "kepala.",
-"mulai": 33.76,
-"akhir": 34.08
-},
-{
-"kata": "Kalau",
-"mulai": 34.43,
-"akhir": 34.95
-},
-{
-"kata": "akhir-akhir",
-"mulai": 34.95,
-"akhir": 35.56
-},
-{
-"kata": "ini",
-"mulai": 35.56,
-"akhir": 35.9
-},
-{
-"kata": "malammu",
-"mulai": 36.27,
-"akhir": 36.82
-},
-{
-"kata": "habis",
-"mulai": 36.82,
-"akhir": 37.19
-},
-{
-"kata": "buat",
-"mulai": 37.19,
-"akhir": 37.38
-},
-{
-"kata": "mikirin",
-"mulai": 37.38,
-"akhir": 37.82
-},
-{
-"kata": "hal",
-"mulai": 37.82,
-"akhir": 37.99
-},
-{
-"kata": "yang",
-"mulai": 37.99,
-"akhir": 38.16
-},
-{
-"kata": "sama,",
-"mulai": 38.16,
-"akhir": 38.46
-},
-{
-"kata": "mungkin",
-"mulai": 38.81,
-"akhir": 39.19
-},
-{
-"kata": "jurnal",
-"mulai": 39.19,
-"akhir": 39.49
-},
-{
-"kata": "ini",
-"mulai": 39.49,
-"akhir": 39.76
-},
-{
-"kata": "bisa",
-"mulai": 39.76,
-"akhir": 39.97
-},
-{
-"kata": "menemani",
-"mulai": 39.97,
-"akhir": 40.35
+"akhir": 27.72
 },
 {
 "kata": "kamu.",
-"mulai": 40.35,
-"akhir": 40.63
+"mulai": 27.72,
+"akhir": 28.06
 },
 {
-"kata": "Ada",
-"mulai": 40.96,
-"akhir": 41.23
+"kata": "Nggak",
+"mulai": 28.32,
+"akhir": 28.61
+},
+{
+"kata": "perlu",
+"mulai": 28.61,
+"akhir": 28.8
+},
+{
+"kata": "rapi,",
+"mulai": 28.8,
+"akhir": 29.31
+},
+{
+"kata": "dan",
+"mulai": 29.31,
+"akhir": 29.84
+},
+{
+"kata": "nggak",
+"mulai": 29.84,
+"akhir": 30.02
+},
+{
+"kata": "ada",
+"mulai": 30.02,
+"akhir": 30.19
+},
+{
+"kata": "yang",
+"mulai": 30.19,
+"akhir": 30.3
+},
+{
+"kata": "baca.",
+"mulai": 30.3,
+"akhir": 30.68
+},
+{
+"kata": "Pelan-pelan,",
+"mulai": 30.99,
+"akhir": 31.94
+},
+{
+"kata": "isi",
+"mulai": 31.94,
+"akhir": 32.57
+},
+{
+"kata": "kepalamu",
+"mulai": 32.57,
+"akhir": 33.08
+},
+{
+"kata": "punya",
+"mulai": 33.08,
+"akhir": 33.35
+},
+{
+"kata": "tempat",
+"mulai": 33.35,
+"akhir": 33.65
+},
+{
+"kata": "lain,",
+"mulai": 33.65,
+"akhir": 34.03
+},
+{
+"kata": "selain",
+"mulai": 34.39,
+"akhir": 34.79
 },
 {
 "kata": "di",
-"mulai": 41.23,
-"akhir": 41.4
+"mulai": 34.79,
+"akhir": 34.96
+},
+{
+"kata": "kepala.",
+"mulai": 34.96,
+"akhir": 35.28
+},
+{
+"kata": "Kalau",
+"mulai": 35.63,
+"akhir": 36.15
+},
+{
+"kata": "akhir-akhir",
+"mulai": 36.15,
+"akhir": 36.76
+},
+{
+"kata": "ini",
+"mulai": 36.76,
+"akhir": 37.1
+},
+{
+"kata": "malammu",
+"mulai": 37.47,
+"akhir": 38.02
+},
+{
+"kata": "habis",
+"mulai": 38.02,
+"akhir": 38.39
+},
+{
+"kata": "buat",
+"mulai": 38.39,
+"akhir": 38.58
+},
+{
+"kata": "mikirin",
+"mulai": 38.58,
+"akhir": 39.02
+},
+{
+"kata": "hal",
+"mulai": 39.02,
+"akhir": 39.19
+},
+{
+"kata": "yang",
+"mulai": 39.19,
+"akhir": 39.36
+},
+{
+"kata": "sama,",
+"mulai": 39.36,
+"akhir": 39.66
+},
+{
+"kata": "mungkin",
+"mulai": 40.01,
+"akhir": 40.39
+},
+{
+"kata": "jurnal",
+"mulai": 40.39,
+"akhir": 40.69
+},
+{
+"kata": "ini",
+"mulai": 40.69,
+"akhir": 40.96
+},
+{
+"kata": "bisa",
+"mulai": 40.96,
+"akhir": 41.17
+},
+{
+"kata": "menemani",
+"mulai": 41.17,
+"akhir": 41.55
+},
+{
+"kata": "kamu.",
+"mulai": 41.55,
+"akhir": 41.83
+},
+{
+"kata": "Ada",
+"mulai": 42.16,
+"akhir": 42.43
+},
+{
+"kata": "di",
+"mulai": 42.43,
+"akhir": 42.6
 },
 {
 "kata": "etalase",
-"mulai": 41.4,
-"akhir": 41.86
+"mulai": 42.6,
+"akhir": 43.06
 },
 {
 "kata": "profilku.",
-"mulai": 41.86,
-"akhir": 42.24
+"mulai": 43.06,
+"akhir": 43.44
 }
 ]
 }

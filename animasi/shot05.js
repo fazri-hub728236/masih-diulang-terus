@@ -1,9 +1,15 @@
-// 5. 10.90-14.00 Near black and glowing pink. The jar in his chest, packed; the lid trembles; then silence and one slow heartbeat.
+// 5. 10.90-15.20 Near black and glowing pink. The jar in his chest, packed; the lid trembles; then a silence like one quiet breath at night: two slow heartbeats, crickets, a few fireflies.
 const D=require('./dasar.js'),T=require('./tokoh.js'),B=require('./benda.js');
 const {W,H,TAU,cl,lerp,sm,ease,sj,mixc,rgb,sR,nz,glow,gelap,lukis,kurva,cuci,mekar,kam,ayun,lin,detak,PINK,HEART}=D;const {sin,cos,PI,abs}=Math;
 const JX=540,JY=1062,JW=432,JH=470,KT=[[255,236,232],[190,104,142]];
 const BL=(()=>{const o=[];const rows=[[-52,4,66],[-128,4,68],[-206,4,66],[-284,4,66],[-356,3,62],[-420,3,54]];rows.forEach(([y,n,s],r)=>{for(let i=0;i<n;i++)o.push({x:(i-(n-1)/2)*(r>4?88:102)+(r%2?16:-12),y:y+12*(sR(i+r*7,2)-.5),s:s*(.95+.14*sR(i+r*5,3)),r:TAU*sR(i+r*9,4),sd:r*4+i})});return o})();
-function gambar(g,t){const getar=sm((t-11.45)/.25)*(1-sm((t-12.80)/.07)),diam=sm((t-12.83)/.28),bt=detak(t),lub=t>13.1?bt:0,cah=(1-.965*diam),u=lin(t,10.6,14),C=kam(1.0+.05*sm(u),540,860);g.save();C.pakai(g);
+// the two beats of the silence, as heard: 13.25 and 14.35, each with its softer second half
+const denyut=t=>{let v=0;for(const d of[13.25,14.35])for(const[o,k]of[[0,1],[.27,.55]]){const u=t-d-o;if(u>=-.017&&u<1.2)v+=k*sm((u+.017)/.10)*Math.exp(-Math.max(0,u-.08)*3.4)}return cl(v,0,1.15)};
+// fireflies: place, first light, 1 = lives at the dark edge and stays while the journal opens
+const KN=[[214,700,12.98,0],[868,612,13.22,0],[176,1108,13.50,0],[905,1086,13.72,0],[724,1246,13.95,0],[92,486,13.36,1],[1002,372,13.62,1],[64,1262,14.05,1]];
+function kunang(g,t){KN.forEach(([x0,y0,ta,tepi],i)=>{const a=sm((t-ta)/1.1)*(1-(tepi?sm((t-15.32)/.44):sm((t-15.02)/.26)));if(a<=.004)return;const u=t-12.9,x=x0+22*nz(u*.30+i*3.7,61)+(tepi?(x0<540?-1:1)*14*sm((t-15.1)/.7):0),y=y0-7*u+20*nz(u*.27+i*5.1,63),b=.50+.50*sm(.5+.5*sin(u*(1.5+.35*sR(i,64))+i*2.4)),q=1+.35*sR(i,65);
+  glow(g,x,y,74*q,[255,176,84],.30*a*b);glow(g,x,y,25*q,[255,206,120],.75*a*b);glow(g,x,y,8.5*q,[255,246,214],1*a*(.55+.45*b))})}
+function gambar(g,t){const getar=sm((t-11.45)/.25)*(1-sm((t-12.80)/.07)),diam=sm((t-12.83)/.28),bt=detak(t),lub=denyut(t),cah=(1-.965*diam),lm=Math.max(0,t-12.85),C=kam(t<12.85?1.0+.05*sm(lin(t,10.6,14)):1.03672+.01975*lm+.0075*lm*lm,540,860);g.save();C.pakai(g);
   let G=g.createRadialGradient(540,860,60,540,860,1200);G.addColorStop(0,rgb([24,4,14]));G.addColorStop(.5,rgb([10,2,7]));G.addColorStop(1,rgb([5,1,4]));g.fillStyle=G;g.fillRect(-100,-100,W+200,H+200);cuci(g,.4,3);
   // body: chin, shoulders, arms; a pale skin lit from inside
   const w={kilauA:.05,c0:[66,22,42],c1:[26,8,20],edge:[34,12,34],ted:[44,14,44],pipi:[255,130,160],gurat:[40,14,40]},ys=[200,1900],b=4*sin(t*2.0)*(1-diam);
@@ -21,7 +27,7 @@ function gambar(g,t){const getar=sm((t-11.45)/.25)*(1-sm((t-12.80)/.07)),diam=sm
   const ty=JY-JH-3-abs(sin(t*37)*7+sin(t*23)*4)*getar,tr=(.034*sin(t*41)+.018*sin(t*29))*getar;if(getar>.01)glow(g,JX,ty+4,JW*.55,[255,190,206],.55*getar,34);B.tutup(g,jx,ty,JW*.86,tr,[186,92,126]);
   if(getar>.01)for(let i=0;i<8;i++){const v=(t*1.4+sR(i,5))%1;glow(g,JX+(sR(i,6)-.5)*JW*.7,ty-v*110,7,[255,200,214],.6*getar*(1-v))}
   // the light goes out
-  g.fillStyle=rgb([5,1,7],.945*diam);g.fillRect(-100,-100,W+200,H+200);g.restore();
-  const p=C.p(JX,JY-JH*.47),z=C.z;g.save();const k=lerp(1,1+.13*lub,diam);gelap(g,p[0],p[1],112*z,[92,14,58],.75*(1-diam),112*z,1.1);glow(g,p[0],p[1],lerp(250,330+230*lub,diam)*z,PINK,lerp(.24,.20+.55*lub,diam));glow(g,p[0],p[1],130*z,[255,150,184],lerp(.16,.34+.4*lub,diam));g.translate(p[0],p[1]);g.beginPath();HEART(g,64*z*k*(1+.05*bt*(1-diam)));G=g.createLinearGradient(0,-60,0,60);G.addColorStop(0,rgb(mixc(mixc([255,128,170],[255,166,196],diam),[255,190,210],lub)));G.addColorStop(1,rgb(mixc([224,40,108],[242,76,134],diam)));g.fillStyle=G;g.globalAlpha=lerp(1,.80+.2*cl(lub),diam);g.fill();g.fillStyle='rgba(255,255,255,.5)';g.beginPath();g.ellipse(-27*z,-21*z,11*z,7*z,-.6,0,TAU);g.fill();g.restore();
-  B.cahayaHangat(g,t,9,.8*(1-diam),31,{x0:140,x1:940,y0:360,y1:1150,t0:10,c:[255,170,150]});mekar(g,.5)}
-module.exports={gambar,lapis:{vin:.5,vc:[.05,.01,.06],hangat:0}};
+  g.fillStyle=rgb([5,1,7],(.945-.13*lub)*diam);g.fillRect(-100,-100,W+200,H+200);if(diam>0)glow(g,JX,JY-JH*.47,430,PINK,.20*lub*diam,470);g.restore();
+  const p=C.p(JX,JY-JH*.47),z=C.z;g.save();const k=lerp(1,1+.24*lub,diam);gelap(g,p[0],p[1],112*z,[92,14,58],.75*(1-diam),112*z,1.1);glow(g,p[0],p[1],lerp(250,300+300*lub,diam)*z,PINK,lerp(.24,.15+.62*lub,diam));glow(g,p[0],p[1],130*z,[255,150,184],lerp(.16,.24+.60*lub,diam));g.translate(p[0],p[1]);g.beginPath();HEART(g,64*z*k*(1+.05*bt*(1-diam)));G=g.createLinearGradient(0,-60,0,60);G.addColorStop(0,rgb(mixc(mixc([255,128,170],[255,166,196],diam),[255,190,210],lub)));G.addColorStop(1,rgb(mixc([224,40,108],[242,76,134],diam)));g.fillStyle=G;g.globalAlpha=lerp(1,.66+.34*cl(lub),diam);g.fill();g.fillStyle='rgba(255,255,255,.5)';g.beginPath();g.ellipse(-27*z,-21*z,11*z,7*z,-.6,0,TAU);g.fill();g.restore();
+  B.cahayaHangat(g,t,9,.8*(1-diam),31,{x0:140,x1:940,y0:360,y1:1150,t0:10,c:[255,170,150]});if(t<15.2)kunang(g,t);mekar(g,.5)}
+module.exports={gambar,kunang,lapis:{vin:.5,vc:[.05,.01,.06],hangat:0}};

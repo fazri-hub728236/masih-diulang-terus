@@ -9,8 +9,10 @@ const gelap=(g,a,b,k)=>{campur(g,a,b,sm(k));g.fillStyle=rgb([10,4,14],.62*sin(PI
 function jendela(g,b,x,y,r,s=1,px=x,py=y,hal=.62){const q=bersih(m);q.save();q.translate(px,py);q.scale(s,s);q.translate(-px,-py);q.drawImage(b,0,0);q.restore();q.globalCompositeOperation='destination-in';const G=q.createRadialGradient(x,y,0,x,y,Math.max(1,r));G.addColorStop(0,'#000');G.addColorStop(hal,'#000');G.addColorStop(1,'rgba(0,0,0,0)');q.fillStyle=G;q.fillRect(0,0,W,H);g.drawImage(m.c,0,0)}
 // through his head into the cinema
 const kepala=(g,a,b,k,t)=>{const[x,y,R]=require('./shot01.js').kepala(t),u=ease(k);g.drawImage(a,0,0);g.save();g.globalAlpha=sm(k*2.2);jendela(g,b,x,y,lerp(R*.55,1750,u*u),1.16-.16*u,540,820,lerp(.45,.8,u));g.restore()};
-// out of the dark: warm light opens on the journal
-const buka=(g,a,b,k)=>{g.fillStyle='#000';g.fillRect(0,0,W,H);g.save();g.globalAlpha=1-sm(k*1.4);g.drawImage(a,0,0);g.restore();g.save();g.globalAlpha=cl(.55+k*.6);jendela(g,b,540,880,lerp(620,2300,ease(k)),1,540,880,lerp(.25,.85,k));g.restore();const u=sin(PI*cl(k*.92+.06))**.8;g.save();g.globalCompositeOperation='screen';glow(g,540,900,lerp(500,1100,k),[255,214,160],.50*u,lerp(700,1500,k));g.restore()};
+// out of the dark, slowly: warm light opens on the journal; the last fireflies stay at the dark edges
+const buka=(g,a,b,k,t)=>{g.fillStyle='#000';g.fillRect(0,0,W,H);g.save();g.globalAlpha=1-sm(k/.24);g.drawImage(a,0,0);g.restore();g.save();g.globalAlpha=sm((k-.05)/.90);jendela(g,b,540,880,lerp(760,2500,sm(k)),1,540,880,lerp(.10,.75,k));g.restore();const u=sin(PI*cl(k))**1.2;g.save();g.globalCompositeOperation='screen';glow(g,540,900,lerp(420,1100,k),[255,208,150],.17*u,lerp(560,1500,k));g.restore();require('./shot05.js').kunang(g,t)};
+// a wash of light covers the page completely before the next picture comes out of it: the two never mix
+const terang=(g,a,b,k,t,c=[192,206,190])=>{const kedua=k>=.42,al=kedua?1-sm((k-.42)/.58):sm(k/.38);g.drawImage(kedua?b:a,0,0);const G=g.createRadialGradient(540,820,80,540,900,1300);G.addColorStop(0,rgb(mixc(c,[255,250,226],.35),al));G.addColorStop(1,rgb(c,al));g.fillStyle=G;g.fillRect(0,0,W,H)};
 // a sheet of paper swings over the picture like a turned page; kiri = where it is hinged
 function lembaran(g,x,kertas,k){const w=70+150*sin(PI*k);const G=g.createLinearGradient(x,0,x+w,0);G.addColorStop(0,rgb(kertas));G.addColorStop(.35,rgb(mixc(kertas,[150,120,120],.10)));G.addColorStop(.62,rgb(mixc(kertas,[120,90,100],.24)));G.addColorStop(1,rgb(mixc(kertas,[120,90,100],.10),0));return[w,G]}
 // journal page opens over the footage and becomes the white field
@@ -26,4 +28,4 @@ const benang=(g,a,b,k,t)=>{campur(g,a,b,sm((k-.18)/.72));const u=ease(cl(k*1.5))
   // strip grows around the thread
   if(f>0){const hw=78*f;g.beginPath();for(let x=-80;x<=x1;x+=30)g.lineTo(x,Y(x)-hw);for(let x=x1;x>=-80;x-=30)g.lineTo(x,Y(x)+hw);g.closePath();g.fillStyle=rgb([44,26,40],.86*f);g.fill();g.fillStyle=rgb([255,226,180],.72*f);for(let x=-60;x<x1-20;x+=46)for(const s of[-1,1]){g.save();g.translate(x,Y(x)+s*hw*.78);g.beginPath();g.roundRect(-10,-7,20,14,4);g.fill();g.restore()}g.fillStyle=rgb([255,206,150],.26*f);for(let x=-60;x<x1-120;x+=150){g.beginPath();g.roundRect(x,Y(x+60)-hw*.55,130,hw*1.1,8);g.fill()}}
   g.beginPath();for(let x=-80;x<=x1;x+=20)g.lineTo(x,Y(x));g.strokeStyle=rgb([206,44,52],1-f*.75);g.lineWidth=9;g.stroke();g.restore()};
-module.exports={larut,cahaya,gelap,kepala,buka,buku,balik,sayap,benang};
+module.exports={larut,cahaya,terang,gelap,kepala,buka,buku,balik,sayap,benang};

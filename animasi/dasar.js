@@ -56,6 +56,6 @@ const kam=(z,x,y,cx=CX,cy=CY)=>({z,p:(X,Y)=>[(X-x)*z+cx,(Y-y)*z+cy],pakai:g=>{g.
 const AKOR=[.40,3.15,5.90,8.65,11.45,14.00,16.80,19.50,22.40];
 const ayun=t=>{let s=0;for(const a of AKOR){const u=t-a;if(u>0&&u<1.5)s+=sm(u/.42)*(1-sm((u-.42)/1.08))}return s}; // 0..1 swell at each chord
 // heart: slow pulse, plus real beats heard in the sound track
-const DETAK=[10.96,13.18,28.16];
+const DETAK=[10.96,13.25,14.35,28.16,47.35]; // 28.16 is on the clock of shot 10
 const detak=t=>{let s=.30*(.5+.5*Math.sin(t*2.3));for(const d of DETAK)for(const[o,k]of[[0,1],[.26,.7]]){const u=t-d-o;if(u>0&&u<.9)s+=k*Math.sin(Math.PI*cl(u/.16)*.5)*Math.exp(-u*5.2)}return s};
 module.exports={createCanvas,GlobalFonts,loadImage,W,H,CX,CY,TAU,cl,lerp,sm,ease,sj,ej,lin,ada,lpv,kf,jalur,sR,nz,mixc,rgb,hex,PINK,kan,bersih,kanvas,sprite,glow,gelap,sinar,fbm,noda,cuci,lukis,poly,kurva,HEART,kabur,mekar,kamera,kam,AKOR,ayun,DETAK,detak};

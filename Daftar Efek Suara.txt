@@ -8,21 +8,34 @@
  10.95 | detak jantung
  11.50 | tutup toples bergetar
  11.55 | puncak keramaian lalu hening mendadak di 12.80
- 14.15 | jurnal dipegang
- 17.55 | halaman dibuka
- 17.95 | langkah kecil di halaman putih
- 19.95 | halaman dibalik
- 21.15 | jam pelan, hening
- 24.10 | tutup toples terbuka
- 24.15 | kertas-kertas terbang keluar
- 24.55 | kertas berubah jadi burung
- 27.15 | selimut dibagi berdua
- 28.15 | detak jantung
- 29.75 | benang kusut terurai
- 31.35 | goresan pena, benang menjadi tulisan
- 34.45 | proyektor melambat sampai berhenti (38.15)
- 36.95 | ujung pita film lepas
- 38.70 | lampu proyektor padam
- 39.35 | tertidur, selimut ditarik
- 40.25 | masuk ke jurnal
- 40.85 | jurnal diletakkan
+ 12.95 | jangkrik masuk pelan, berbunyi terus sampai 17.05 melewati munculnya jurnal
+ 13.25 | detak jantung
+ 14.35 | detak jantung
+ 15.35 | jurnal dipegang
+ 18.75 | halaman dibuka
+ 19.15 | langkah kecil di halaman putih
+ 21.15 | halaman dibalik
+ 22.35 | jam pelan, hening
+ 25.30 | tutup toples terbuka
+ 25.35 | kertas-kertas terbang keluar
+ 25.75 | kertas berubah jadi burung
+ 28.35 | selimut dibagi berdua
+ 29.35 | detak jantung
+ 30.95 | benang kusut terurai
+ 32.55 | goresan pena, benang menjadi tulisan
+ 35.65 | proyektor melambat sampai berhenti (39.35)
+ 38.15 | ujung pita film lepas
+ 39.90 | lampu proyektor padam
+ 40.55 | tertidur, selimut ditarik
+ 41.45 | masuk ke jurnal
+ 42.05 | jurnal diletakkan
+ 44.00 | keresek piringan hitam kembali
+ 44.60 | burung pagi, pelan
+ 44.95 | memeluk jurnal
+ 45.05 | jarum diangkat, piringan berhenti
+ 45.55 | langkah turun dari piringan
+ 46.05 | langkah
+ 46.20 | kepak burung kertas
+ 46.55 | langkah
+ 47.00 | denting lembut
+ 47.35 | detak jantung terakhir
